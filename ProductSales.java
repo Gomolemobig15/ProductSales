@@ -1,0 +1,51 @@
+
+public class ProductSales {
+
+    public int TotalSales(int[][] productSales) {
+        int total = 0;
+        for (int i = 0; i < productSales.length; i++) {
+            for (int j = 0; j < productSales[i].length; j++) {
+                total += productSales[i][j];
+            }
+        }
+        return total;
+    }
+
+    public double AverageSales(int[][] productSales) {
+        int total = 0;
+        int count = 0;
+        for (int i = 0; i < productSales.length; i++) {
+            for (int j = 0; j < productSales[i].length; j++) {
+                total += productSales[i][j];
+                count++;
+            }
+        }
+        return (double) total / count;
+    }
+
+    public int MaxSale(int[][] productSales) {
+        int max = productSales[0][0];
+        for (int i = 0; i < productSales.length; i++) {
+            for (int j = 0; j < productSales[i].length; j++) {
+                if (productSales[i][j] > max) {
+                    max = productSales[i][j];
+                }
+            }
+        }
+        return max;
+    }
+
+    public int MinSale(int[][] productSales) {
+        int min = productSales[0][0];
+        for (int i = 0; i < productSales.length; i++) {
+            for (int j = 0; j < productSales[i].length; j++) {
+                if (productSales[i][j] < min) {
+                    min = productSales[i][j];
+                }
+            }
+        }
+        return min;
+    }
+}
+ 
+
